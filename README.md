@@ -31,7 +31,7 @@ Tras ejecutar nuestro pipeline, los resultados nos han revelado historias muy cl
 
 ---
 
-## 6. 🛠️ Guía Técnica de Ejecución
+## Guía Técnica de Ejecución
 
 Para replicar este estudio en vuestro equipo, seguid estos pasos de forma consecutiva:
 
@@ -55,7 +55,6 @@ Es obligatorio procesar primero los datos originales para generar el archivo lim
 python main.py
 
 ```
-
 
 Este paso leerá los datos de `data/raw/`, aplicará la lógica de `src/` y guardará el resultado en `data/processed/`.\n
 
