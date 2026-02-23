@@ -57,7 +57,8 @@ python main.py
 ```
 
 
-*Este paso leerá los datos de `data/raw/`, aplicará la lógica de `src/` y guardará el resultado en `data/processed/`.*
+Este paso leerá los datos de `data/raw/`, aplicará la lógica de `src/` y guardará el resultado en `data/processed/`.\n
+
 3. **Análisis y Visualización:**
 Una vez generado el dataset procesado, podéis abrir el Notebook para explorar las gráficas e interpretaciones:
 ```bash
